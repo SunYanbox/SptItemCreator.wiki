@@ -1,5 +1,7 @@
 #### 快捷方式
 
+[主页](https://github.com/SunYanbox/SptItemCreator/wiki)
+
 [本模组更新日志](https://github.com/SunYanbox/SptItemCreator/wiki/%E6%9B%B4%E6%96%B0%E6%97%A5%E5%BF%97)
 
 常用常量
