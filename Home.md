@@ -6,13 +6,13 @@
 
 [本模组更新日志](https://github.com/SunYanbox/SptItemCreator/wiki/%E6%9B%B4%E6%96%B0%E6%97%A5%E5%BF%97)
 
+常用常量
 
-
-[[常用常量](https://github.com/SunYanbox/SptItemCreator/wiki/Home/%E5%B8%B8%E7%94%A8%E5%B8%B8%E9%87%8F)](常用常量)
-
-- [[饮品食物与药品相关常量](https://github.com/SunYanbox/SptItemCreator/wiki/Home/%E9%A5%AE%E5%93%81%E9%A3%9F%E7%89%A9%E4%B8%8E%E8%8D%AF%E5%93%81%E7%9B%B8%E5%85%B3%E5%B8%B8%E9%87%8F)](饮品食物与药品相关常量)
-- [[子弹相关常量](https://github.com/SunYanbox/SptItemCreator/wiki/Home/%E5%AD%90%E5%BC%B9%E7%9B%B8%E5%85%B3%E5%B8%B8%E9%87%8F)](子弹相关常量)
-- [[常用MongoId常量](https://github.com/SunYanbox/SptItemCreator/wiki/Home/%E5%B8%B8%E7%94%A8MongoId%E5%B8%B8%E9%87%8F)](常用MongoId常量)
+- [饮品食物与药品相关常量](https://github.com/SunYanbox/SptItemCreator/wiki/const%E2%80%90drink_food_drug)
+- [子弹相关常量](https://github.com/SunYanbox/SptItemCreator/wiki/cosnt%E2%80%90ammo)
+- [常用MongoId常量](https://github.com/SunYanbox/SptItemCreator/wiki/const%E2%80%90mongoId)
+- [稀有度rarityPvE常量](https://github.com/SunYanbox/SptItemCreator/wiki/const%E2%80%90rarityPvE)
+- [物品声音itemSound常量](https://github.com/SunYanbox/SptItemCreator/wiki/const%E2%80%90itemSound)
 
 ## 参考文献
 
